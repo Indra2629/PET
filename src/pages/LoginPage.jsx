@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Apple, Eye, EyeOff, LockKeyhole, Mail, ShieldCheck, UserRound } from 'lucide-react'
 
 const inputClassName =
-  'w-full rounded-t-xl border-b-2 border-slate-300/40 bg-[#e9edf7] px-4 py-4 text-sm text-slate-900 outline-none transition-all focus:border-blue-600 focus:bg-white dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100'
+  'w-full rounded-t-xl border-b-2 border-slate-300/40 bg-[#e9edf7] px-4 py-4 text-sm text-slate-900 outline-none transition-all placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:bg-slate-900 dark:focus:text-slate-100'
 
 const LoginPage = ({ onAuthenticate }) => {
   const [mode, setMode] = useState('login')

@@ -35,6 +35,34 @@ Frontend:
 API:
 - `http://localhost:3001`
 
+## Test On Phone Or Another Device
+
+1. Make sure your laptop and phone are on the same Wi-Fi network.
+2. Start the app with:
+
+```powershell
+npm run dev
+```
+
+3. In the terminal, note the local network IP shown by Vite or the API server.
+4. On your phone, open:
+
+```text
+http://YOUR-PC-IP:5173
+```
+
+Example:
+
+```text
+http://192.168.1.7:5173
+```
+
+Notes:
+
+- The frontend now listens on your local network.
+- The API also listens on your local network, but in development the frontend proxies `/api` requests for you.
+- If the phone cannot connect, allow Node.js through Windows Firewall on Private networks.
+
 ## Available scripts
 
 ```powershell
@@ -56,6 +84,8 @@ npm run lint
 ## Vercel Deployment
 
 This repo includes [vercel.json](/c:/Users/Indra/Desktop/PFD/vercel.json) and [api/index.js](/c:/Users/Indra/Desktop/PFD/api/index.js) so the React app and API can be deployed together on Vercel.
+
+See the full checklist in [VERCEL_DEPLOYMENT.md](/c:/Users/Indra/Desktop/PFD/VERCEL_DEPLOYMENT.md).
 
 Required production environment variables:
 
